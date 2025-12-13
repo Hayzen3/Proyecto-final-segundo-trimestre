@@ -1,0 +1,895 @@
+/* --- ESTILOS GENERALES --- */
+body {
+  background: #000000 !important;
+  font-family: "BBH Sans Bogle", sans-serif !important;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+}
+
+.portada {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portada img {
+  width: 800px;
+  padding-bottom: 50px;
+}
+
+.row {
+  padding: 0px 10%;
+  padding-bottom: 50px;
+}
+
+.carousel-item img {
+  margin: auto;
+  object-fit: cover;
+}
+
+.carousel-inner .carousel-item img {
+  height: 80vh;
+  width: 90vw;
+}
+
+#videos {
+  text-align: center;
+  margin-left: 5%;
+}
+
+iframe {
+  width: 300px;
+  height: 100%;
+  margin: 0 20px;
+  border-radius: 10px;
+}
+
+h3 {
+  color: white;
+}
+
+.carrito-producto-titulo-colortexto{
+  color: black;
+}
+
+h4 {
+  color: white;
+}
+
+#nosotros h2 {
+  color: red;
+  display: flex;
+  justify-content: center;
+}
+
+#nosotros p {
+  color: white;
+  text-align: center;
+}
+
+
+#nosotros li {
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+
+#sobre{
+  background: #111;
+  padding: 20px;
+  margin: 20px 10px 20px 10px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #333;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#equipo{
+  background: #111;
+  padding: 20px;
+  margin: 20px 10px 20px 10px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #333;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#contacto{
+  background: #111;
+  padding: 20px;
+  margin: 20px 10px 20px 10px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #333;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+#contacto h2{
+  color: red;
+
+}
+
+#caja-contacto{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+  background: #111;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #222;
+}
+
+
+/* Logo */
+.navbar .logo img {
+  height: 65px;
+  width: 100px;
+}
+
+/* Menú principal */
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 30px;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: red;
+}
+
+/* --- NAVBAR EXTRA: Buscador + Login + Carrito --- */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Buscador */
+.search-bar {
+  display: flex;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.search-bar input {
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  outline: none;
+  width: 160px;
+  font-size: 14px;
+}
+
+.search-bar button {
+  background: red;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.search-bar button:hover {
+  background: darkred;
+}
+
+/* Botón Login */
+.btn-login {
+  padding: 8px 14px;
+  border: 1px solid red;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+  background: red;
+  color: white;
+}
+
+/* Carrito */
+.cart {
+  font-size: 20px;
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.cart:hover {
+  color: red;
+}
+
+/* --- CONTENEDOR DE TARJETAS --- */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* --- TARJETAS DE JUEGOS --- */
+.game-card {
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #333;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.8);
+}
+
+/* --- LOGOS REDONDOS --- */
+.game-card img {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #1a1a1a;
+  padding: 15px;
+  display: block;
+  margin: 0 auto 15px;
+  border: 2px solid #333;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto iluminado */
+.game-card img:hover {
+  border: 2px solid red;
+  box-shadow: 0 0 20px red;
+}
+
+/* --- TEXTOS --- */
+.game-subtitle {
+  color: red;
+  font-weight: bold;
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+.game-title {
+  font-size: 22px;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.game-desc {
+  font-size: 14px;
+  color: #ddd;
+  margin: 10px 0;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.container-product {
+  display: flex;
+  align-content: center;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* --- BOTONES --- */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn {
+  background: red !important;
+  color: white !important;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease !important;
+}
+
+.btn:hover {
+  background: darkred !important;
+}
+
+/* --- DETALLES (Minecraft y demás) --- */
+.detail-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 40px;
+  max-width: 1200px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+.detail-section.reverse {
+  flex-direction: row-reverse;
+}
+
+.detail-img img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+  border: 2px solid #333;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+}
+
+.detail-text {
+  max-width: 500px;
+}
+
+.detail-text h1 {
+  font-size: 36px;
+  color: rgb(81, 255, 0);
+  margin-bottom: 15px;
+}
+
+.detail-text p {
+  font-size: 16px;
+  color: #ddd;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+
+  .detail-section,
+  .detail-section.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* --- COLORES POR JUEGO --- */
+body.gta .detail-text h1 {
+  color: orange;
+}
+
+body.assassins .detail-text h1 {
+  color: #e60000;
+}
+
+body.assassins .btn {
+  background: #e60000;
+}
+
+body.cod .detail-text h1 {
+  color: #f1c40f;
+}
+
+body.cod .btn {
+  background: #f1c40f;
+  color: #000;
+}
+
+body.lol .detail-text h1 {
+  color: #0050e5;
+}
+
+body.lol .btn {
+  background: #1e90ff;
+  color: #fff;
+}
+
+body.fifa .detail-text h1 {
+  color: #2ecc71;
+}
+
+body.fifa .btn {
+  background: #2ecc71;
+  color: #000;
+}
+
+body.fortnite .detail-text h1 {
+  color: #a259ff;
+}
+
+body.fortnite .btn {
+  background: #a259ff;
+  color: #fff;
+}
+
+body.re4 .detail-text h1 {
+  color: #e74c3c;
+}
+
+body.re4 .btn {
+  background: #e74c3c;
+}
+
+body.roblox .detail-text h1 {
+  color: #47e3ff;
+}
+
+body.roblox .btn {
+  background: #47cbff;
+}
+
+body.forza5 .detail-text h1 {
+  color: #3498db;
+}
+
+body.forza5 .btn {
+  background: #3498db;
+}
+
+body.ets2 .detail-text h1 {
+  color: #f39c12;
+}
+
+body.ets2 .btn {
+  background: #f39c12;
+  color: #000;
+}
+
+/* --- 📱 AJUSTES RESPONSIVE PARA CELULARES --- */
+@media (max-width: 1024px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px 20px;
+    text-align: center;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .navbar-right {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 10px;
+  }
+
+  .search-bar input {
+    width: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* NavBar: convertir en columnas */
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .navbar .logo img {
+    height: 50px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .navbar-right {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .search-bar {
+    width: 90%;
+  }
+
+  .search-bar input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+
+  /* Ajustes para pantallas pequeñas */
+  body {
+    font-size: 14px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    padding: 10px;
+  }
+
+  .game-card {
+    padding: 15px;
+  }
+
+  .game-card img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .game-title {
+    font-size: 18px;
+  }
+
+  .game-desc {
+    font-size: 13px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 10px;
+  }
+}
+
+
+/**/
+
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700;800;900&display=swap');
+
+
+:root {
+    --clr-main: black; /*Color de fondo de todo*/
+    --clr-main-light: lightgray;
+    --clr-white: #ececec;
+    --clr-gray: #e2e2e2;
+    --clr-red: #961818;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Red Hat Text', sans-serif;
+}
+
+
+
+
+h1, h2, h3, h4, h5, h6, p, a, input, textarea, ul {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+ul {
+    list-style-type: none;
+}
+
+
+a {
+    text-decoration: none;
+}
+.wrapper {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    background-color: var(--clr-main);
+}
+aside {
+    padding: 2rem;
+    padding-right: 0;
+    color: var(--clr-white);
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.logo {
+    font-weight: 400;
+    font-size: 1.3rem;
+}
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+.boton-menu {
+    background-color: transparent;
+    border: 0;
+    color: var(--clr-white);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-weight: 600;
+    padding: 1rem;
+    font-size: .85rem;
+    width: 100%;
+}
+.boton-menu.active {
+    background-color: var(--clr-red);
+    color: var(--clr-main);
+    border-top-left-radius: 1rem;
+    border-bottom-left-radius: 1rem;
+    position: relative;
+}
+
+
+.boton-menu.active::before {
+    content: '';
+    position: absolute;
+    width: 1rem;
+    height: 2rem;
+    bottom: 100%;
+    right: 0;
+    background-color: transparent;
+    border-bottom-right-radius: .5rem;
+    box-shadow: 0 1rem 0 var(--clr-red);
+}
+
+
+.boton-menu.active::after {
+    content: '';
+    position: absolute;
+    width: 1rem;
+    height: 2rem;
+    top: 100%;
+    right: 0;
+    background-color: transparent;
+    border-top-right-radius: .5rem;
+    box-shadow: 0 -1rem 0 var(--clr-red);
+}
+
+
+
+
+.boton-menu > i.bi-hand-index-thumb-fill,
+.boton-menu > i.bi-hand-index-thumb {
+    transform: rotateZ(90deg);
+}
+
+
+.boton-carrito {
+    margin-top: 2rem;
+}
+
+
+.numerito {
+    background-color: var(--clr-white);
+    color: var(--clr-main);
+    padding: .15rem .25rem;
+    border-radius: .25rem;
+}
+
+
+.boton-carrito.active .numerito {
+    background-color: var(--clr-main);
+    color: var(--clr-white);
+}
+
+
+.texto-footer {
+    color: var(--clr-main-light);
+    font-size: .85rem;
+}
+
+
+main {
+    background-color: var(--clr-red);
+    margin: 1rem;
+    margin-left: 0;
+    border-radius: 2rem;
+    padding: 3rem;
+}
+
+
+.titulo-principal {
+    color: var(--clr-main);
+    margin-bottom: 2rem;
+}
+
+
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+
+.producto-imagen {
+    max-width: 100%;
+    border-radius: 1rem;
+    background-color: gray;
+}
+
+
+
+
+.producto-detalles {
+    background-color: var(--clr-main);
+    color: var(--clr-white);
+    padding: .5rem;
+    border-radius: 1rem;
+    margin-top: -2rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+}
+.producto-titulo {
+    font-size: 1rem;
+}
+
+
+.producto-agregar {
+    border: 0;
+    background-color: var(--clr-white);
+    color: var(--clr-main);
+    padding: .4rem;
+    text-transform: uppercase;
+    border-radius: 2rem;
+    cursor: pointer;
+    border: 2px solid var(--clr-white);
+    transition: background-color .2s, color .2s;
+}
+
+
+.producto-agregar:hover {
+    background-color: var(--clr-main);
+    color: var(--clr-white);
+}
+
+
+.cantidad-controles {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.cantidad-btn {
+    background-color: #ddd;
+    border: none;
+    padding: 4px 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+
+
+.contenedor-carrito {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+
+.carrito-vacio,
+.carrito-comprado {
+    color: var(--clr-main);
+}
+
+
+.carrito-productos {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+.carrito-producto {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--clr-gray);
+    color: var(--clr-main);
+    padding: .5rem;
+    padding-right: 1.5rem;
+    border-radius: 1rem;
+}
+
+
+
+
+.carrito-producto-imagen {
+    width: 4rem;
+    border-radius: 1rem;
+}
+
+
+.carrito-producto small {
+    font-size: .75rem;
+}
+
+
+.carrito-producto-eliminar {
+    border: 0;
+    background-color: transparent;
+    color: var(--clr-red);
+    cursor: pointer;
+}
+
+
+.carrito-acciones {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+
+.carrito-acciones-vaciar {
+    border: 0;
+    background-color: var(--clr-gray);
+    padding: 1rem;
+    border-radius: 1rem;
+    color: var(--clr-main);
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+
+.carrito-acciones-derecha {
+    display: flex;
+}
+
+
+.carrito-acciones-total {
+    display: flex;
+    background-color: var(--clr-gray);
+    padding: 1rem;
+    color: var(--clr-main);
+    text-transform: uppercase;
+    border-top-left-radius: 1rem;
+    border-bottom-left-radius: 1rem;
+    gap: 1rem;
+}
+
+
+.carrito-acciones-comprar {
+    border: 0;
+    background-color: var(--clr-main);
+    padding: 1rem;
+    color: var(--clr-white);
+    text-transform: uppercase;
+    cursor: pointer;
+    border-top-right-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+
+
+.disabled {
+    display: none;
+}
+
